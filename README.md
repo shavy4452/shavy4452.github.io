@@ -13,6 +13,7 @@ dependencies, trackers or external requests.
 | `assets/headshot.webp` | Profile photo |
 | `assets/og.png` | Link-preview image for LinkedIn, X, Slack and others (1200x630) |
 | `assets/favicon.svg` | Browser tab icon |
+| `assets/projects/*.svg` | Illustrative project diagrams shown on each card and in its case study (generic flows, no real data) |
 | `robots.txt`, `sitemap.xml` | Search engine files |
 | `.nojekyll` | Tells GitHub Pages to serve files as they are |
 
@@ -79,8 +80,11 @@ the end of the file; each card's button points to one with `data-case`.
 
 - Dark theme by default; follows the visitor's light-mode preference; the
   toggle remembers the choice.
-- Count-up metrics, terminal typing, scroll reveal and animated flow diagrams,
-  all disabled for visitors who prefer reduced motion. All text is in the HTML,
+- Animated threat-graph background, decrypting text, terminal typing, count-up
+  metrics, card tilt, scroll reveal and animated flow diagrams. They play by
+  default (many work laptops have Windows animation effects switched off, which
+  would otherwise hide them); the pause/play button in the header turns them
+  off or on and remembers the choice. All text is in the HTML,
   so it remains readable without JavaScript.
 - Case studies open in an accessible modal: keyboard focus is kept inside, Esc
   closes it and focus returns to the card.
