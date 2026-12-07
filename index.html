@@ -1,0 +1,1507 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarvesh Singh — SOAR &amp; AI/Automation Engineer</title>
+<meta name="description" content="SOAR and AI automation engineer at Deloitte building Cortex XSOAR playbooks, AI agents and MITRE ATT&amp;CK detections. Gurgaon, India; open to remote and relocation.">
+<meta name="author" content="Sarvesh Singh">
+<link rel="canonical" href="https://shavy4452.github.io/">
+<meta name="theme-color" content="#060a13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f8fc" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Sarvesh Singh">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://shavy4452.github.io/">
+<meta property="og:title" content="Sarvesh Singh — SOAR &amp; AI/Automation Engineer">
+<meta property="og:description" content="I automate security operations so analysts spend time on judgment, not busywork.">
+<meta property="og:image" content="https://shavy4452.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sarvesh Singh — SOAR &amp; AI/Automation Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sarvesh Singh — SOAR &amp; AI/Automation Engineer">
+<meta name="twitter:description" content="I automate security operations so analysts spend time on judgment, not busywork.">
+<meta name="twitter:image" content="https://shavy4452.github.io/assets/og.png">
+<meta name="twitter:image:alt" content="Sarvesh Singh — SOAR &amp; AI/Automation Engineer">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/headshot.webp" as="image" type="image/webp">
+<script>
+  /* Apply the saved or OS theme before first paint. Dark unless the OS prefers light. */
+  (function () {
+    try {
+      var s = localStorage.getItem("theme");
+      document.documentElement.dataset.theme = s === "light" || s === "dark" ? s
+        : (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    } catch (e) {}
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sarvesh Singh",
+  "jobTitle": "SOAR & AI/Automation Engineer",
+  "url": "https://shavy4452.github.io/",
+  "email": "mailto:sarveshsingh1322@gmail.com",
+  "image": "https://shavy4452.github.io/assets/headshot.webp",
+  "address": { "@type": "PostalAddress", "addressLocality": "Gurgaon", "addressCountry": "IN" },
+  "worksFor": { "@type": "Organization", "name": "Deloitte" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Chandigarh University" },
+  "knowsAbout": ["Cortex XSOAR", "Security automation", "AI agents", "Microsoft Sentinel", "KQL", "Python", "Azure AI Foundry", "MITRE ATT&CK", "Incident response"],
+  "sameAs": ["https://www.linkedin.com/in/sarveshsingh1322/", "https://github.com/shavy4452"]
+}
+</script>
+<style>
+/* ===== Theme tokens ===== */
+:root, :root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #060a13;
+  --bg-2: #0a1020;
+  --surface: #0d1527;
+  --surface-2: #131d33;
+  --ink: #e6edf7;
+  --muted: #9aa8bf;
+  --line: #1d2a44;
+  --line-strong: #2a3b5c;
+  --accent: #22d3ee;
+  --accent-2: #38bdf8;
+  --accent-ink: #03141a;
+  --accent-soft: rgb(34 211 238 / .09);
+  --accent-line: rgb(34 211 238 / .38);
+  --glow: 0 0 0 1px rgb(34 211 238 / .25), 0 0 32px -6px rgb(34 211 238 / .35);
+  --ok: #4ade80;
+  --grid: rgb(34 211 238 / .07);
+  --shadow: 0 18px 50px -20px rgb(0 0 0 / .7);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f8fc;
+  --bg-2: #eaf0f7;
+  --surface: #ffffff;
+  --surface-2: #eef3f9;
+  --ink: #0b1526;
+  --muted: #45546b;
+  --line: #d6dfeb;
+  --line-strong: #bccadc;
+  --accent: #0e7490;
+  --accent-2: #0369a1;
+  --accent-ink: #ffffff;
+  --accent-soft: rgb(14 116 144 / .07);
+  --accent-line: rgb(14 116 144 / .35);
+  --glow: 0 0 0 1px rgb(14 116 144 / .25), 0 10px 30px -12px rgb(14 116 144 / .35);
+  --ok: #15803d;
+  --grid: rgb(14 116 144 / .07);
+  --shadow: 0 18px 40px -24px rgb(15 23 42 / .35);
+}
+
+/* ===== Base ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 Inter, "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+.mono { font-family: ui-monospace, "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.container { width: min(1160px, 100% - 2.5rem); margin-inline: auto; }
+@media (min-width: 640px) { .container { width: min(1160px, 100% - 4rem); } }
+
+/* Fixed cyber backdrop: grid + glows. Decorative only. */
+.backdrop { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.backdrop::before {
+  content: ""; position: absolute; inset: 0;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 85% 70% at 50% 0%, #000 30%, transparent 80%);
+}
+.backdrop::after {
+  content: ""; position: absolute; inset: -20% -10% auto -10%; height: 70vh;
+  background: radial-gradient(40% 50% at 75% 20%, rgb(34 211 238 / .12), transparent 70%),
+              radial-gradient(35% 45% at 15% 10%, rgb(56 189 248 / .08), transparent 70%);
+}
+:root[data-theme="light"] .backdrop::after { opacity: .6; }
+
+/* ===== Header ===== */
+.skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 60;
+  background: var(--accent); color: var(--accent-ink); padding: .6rem 1rem; border-radius: 8px; font-weight: 600;
+}
+.skip:focus { top: .75rem; }
+.site-header {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 1rem; }
+.brand { display: flex; align-items: center; gap: .75rem; border-radius: 8px; }
+.brand-mark {
+  display: grid; place-items: center; width: 38px; height: 38px; border-radius: 9px;
+  border: 1px solid var(--accent-line); color: var(--accent); font-weight: 700; font-size: .85rem;
+  background: var(--accent-soft); box-shadow: var(--glow);
+}
+.brand-name { font-weight: 600; font-size: .95rem; }
+.brand-name small { display: block; color: var(--muted); font-size: .7rem; font-weight: 400; letter-spacing: .04em; }
+.nav-links { display: none; gap: .25rem; }
+.nav-links a { padding: .45rem .75rem; border-radius: 7px; color: var(--muted); font-size: .88rem; transition: color .2s, background .2s; }
+.nav-links a:hover { color: var(--ink); }
+.nav-links a[aria-current] { color: var(--accent); background: var(--accent-soft); }
+
+.header-actions { display: flex; align-items: center; gap: .5rem; }
+.icon-btn {
+  display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 9px;
+  border: 1px solid var(--line); color: var(--muted); transition: color .2s, border-color .2s;
+}
+.icon-btn:hover { color: var(--ink); border-color: var(--accent-line); }
+.icon-btn svg { width: 18px; height: 18px; }
+.theme-sun { display: none; }
+:root[data-theme="dark"] .theme-sun { display: block; }
+:root[data-theme="dark"] .theme-moon { display: none; }
+.mobile-nav { border-top: 1px solid var(--line); background: var(--surface); }
+.mobile-nav a { display: block; padding: .9rem 0; border-bottom: 1px solid var(--line); font-size: 1rem; }
+.mobile-nav li:last-child a { border-bottom: 0; }
+@media (min-width: 860px) { .nav-links { display: flex; } .menu-btn, .mobile-nav { display: none !important; } }
+
+/* ===== Buttons, chips ===== */
+.btn {
+  display: inline-flex; align-items: center; gap: .55rem; padding: .8rem 1.15rem; border-radius: 10px;
+  font-weight: 600; font-size: .92rem; border: 1px solid var(--line-strong); background: var(--surface);
+  transition: transform .2s, border-color .2s, box-shadow .2s, filter .2s;
+}
+.btn svg { width: 18px; height: 18px; }
+.btn:hover { transform: translateY(-1px); border-color: var(--accent-line); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); border-color: transparent; box-shadow: var(--glow); }
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-ghost { background: transparent; border-color: transparent; text-decoration: underline; text-decoration-color: var(--accent-line); text-underline-offset: 5px; }
+.btn-ghost:hover { text-decoration-color: var(--accent); }
+.chip { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .6rem; border-radius: 6px; border: 1px solid var(--line); font-size: .74rem; color: var(--muted); background: var(--surface-2); }
+.chip-accent { color: var(--accent); border-color: var(--accent-line); background: var(--accent-soft); }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 10px var(--ok); flex: none; }
+
+/* ===== Sections ===== */
+section { position: relative; }
+.section { padding: 5rem 0; border-top: 1px solid var(--line); }
+.section-head { max-width: 46rem; margin-bottom: 2.5rem; }
+.eyebrow { color: var(--accent); font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; }
+.eyebrow::before { content: "// "; opacity: .6; }
+.section-title { margin-top: .6rem; font-size: clamp(1.8rem, 3.2vw, 2.4rem); line-height: 1.15; letter-spacing: -.02em; font-weight: 650; }
+.section-intro { margin-top: .75rem; color: var(--muted); }
+
+/* ===== Hero ===== */
+.hero { padding: 3.5rem 0 3rem; }
+.hero-grid { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 1000px) { .hero-grid { grid-template-columns: 1.35fr 1fr; gap: 3.5rem; } .hero { padding: 4rem 0 3.5rem; } }
+.status { display: inline-flex; align-items: center; gap: .55rem; padding: .35rem .75rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: .74rem; color: var(--muted); }
+.status strong { color: var(--ink); font-weight: 600; }
+.hero h1 { margin-top: 1.25rem; font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.02; letter-spacing: -.035em; font-weight: 700; }
+.hero h1 .accent { color: var(--accent); }
+.role { margin-top: .75rem; font-size: clamp(1rem, 1.6vw, 1.15rem); color: var(--muted); }
+.role::before { content: "> "; color: var(--accent); }
+.statement { margin-top: 1.4rem; font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.3; font-weight: 550; letter-spacing: -.015em; max-width: 36rem; }
+.statement mark { background: none; color: var(--accent); }
+.where { margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: .35rem .6rem; align-items: center; color: var(--muted); font-size: .92rem; }
+.where svg { width: 17px; height: 17px; color: var(--accent); }
+.where strong { color: var(--ink); font-weight: 500; }
+.ctas { margin-top: 1.8rem; display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* Terminal card */
+.terminal { border: 1px solid var(--line-strong); border-radius: 14px; background: var(--bg-2); box-shadow: var(--shadow); overflow: hidden; position: relative; }
+.term-bar { display: flex; align-items: center; gap: .45rem; padding: .7rem .9rem; border-bottom: 1px solid var(--line); background: var(--surface); }
+.term-bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--line-strong); }
+.term-bar span { margin-left: .6rem; font-size: .72rem; color: var(--muted); }
+.term-body { padding: 1.2rem 1.2rem 1.4rem; font-size: .84rem; line-height: 1.75; }
+.term-id { display: flex; align-items: center; gap: 1rem; padding-bottom: 1rem; margin-bottom: .9rem; border-bottom: 1px dashed var(--line); }
+.avatar { position: relative; width: 84px; height: 84px; flex: none; }
+.avatar img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-line); }
+.avatar::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 1px dashed var(--accent-line); animation: spin 18s linear infinite; }
+.term-id p { font-family: inherit; }
+.term-id .name { color: var(--ink); font-weight: 700; font-size: .95rem; }
+.term-id .tag { color: var(--muted); font-size: .75rem; }
+.term-line { white-space: pre-wrap; overflow-wrap: break-word; }
+.prompt { color: var(--accent); }
+.term-out { color: var(--muted); padding-left: 1.1rem; overflow-wrap: break-word; }
+.term-out .tok { white-space: nowrap; }
+.term-out b { color: var(--ink); font-weight: 600; }
+.cursor { display: inline-block; width: .55em; height: 1.05em; background: var(--accent); vertical-align: -2px; animation: blink 1.1s steps(1) infinite; }
+.scanline { position: absolute; left: 0; right: 0; top: 0; height: 40%; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, rgb(34 211 238 / .05), transparent); animation: scan 6s linear infinite; }
+.js-typing .term-step { opacity: 0; }
+.js-typing .term-step.on { opacity: 1; transition: opacity .25s; }
+.js-typing .term-step .term-out { opacity: 0; transform: translateX(-4px); transition: opacity .35s, transform .35s; }
+.js-typing .term-step.done .term-out { opacity: 1; transform: none; }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes scan { from { transform: translateY(-100%); } to { transform: translateY(260%); } }
+
+/* ===== Impact ===== */
+.impact { padding: 2.75rem 0 3.25rem; border-top: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 45%, transparent); }
+.impact-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .5rem 2rem; margin-bottom: 1.4rem; }
+.impact-head h2 { margin-top: .4rem; font-size: clamp(1.4rem, 2.4vw, 1.8rem); letter-spacing: -.02em; font-weight: 650; }
+.impact-head p { color: var(--muted); font-size: .9rem; }
+.metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--line); }
+@media (min-width: 720px) { .metrics { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1100px) { .metrics { grid-template-columns: repeat(6, 1fr); } }
+.metric { background: var(--surface); padding: 1.2rem 1.1rem 1.1rem; display: flex; flex-direction: column; position: relative; }
+.metric::before { content: ""; position: absolute; left: 0; top: 0; width: 28px; height: 2px; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+.metric-value { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem; color: var(--accent); font-size: clamp(1.6rem, 2.6vw, 2rem); font-weight: 700; line-height: 1.05; }
+.metric-value .num { display: inline-block; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.metric-value .unit { font-size: .55em; color: var(--muted); font-weight: 600; }
+.metric-label { margin-top: .55rem; font-weight: 600; font-size: .9rem; }
+.metric-source { margin-top: auto; padding-top: .8rem; font-size: .7rem; color: var(--muted); line-height: 1.45; }
+
+/* ===== Work ===== */
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.6rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; }
+.filter { padding: .42rem .85rem; border-radius: 8px; border: 1px solid var(--line); color: var(--muted); font-size: .78rem; transition: all .2s; }
+.filter:hover { color: var(--ink); border-color: var(--accent-line); }
+.filter[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); box-shadow: var(--glow); }
+.count { font-size: .78rem; color: var(--muted); }
+.cards { display: grid; gap: 1.1rem; }
+@media (min-width: 720px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1060px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+.card {
+  position: relative; display: flex; flex-direction: column; height: 100%; padding: 1.4rem 1.35rem 1.25rem;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--surface);
+  transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+.card::before, .card::after { content: ""; position: absolute; width: 14px; height: 14px; border-color: var(--accent); opacity: 0; transition: opacity .25s; }
+.card::before { top: -1px; left: -1px; border-top: 2px solid; border-left: 2px solid; border-top-left-radius: 14px; }
+.card::after { bottom: -1px; right: -1px; border-bottom: 2px solid; border-right: 2px solid; border-bottom-right-radius: 14px; }
+.card:hover, .card:focus-within { transform: translateY(-4px); border-color: var(--accent-line); box-shadow: var(--shadow); }
+.card:hover::before, .card:hover::after, .card:focus-within::before, .card:focus-within::after { opacity: 1; }
+.card-id { display: flex; justify-content: space-between; align-items: center; gap: .5rem; font-size: .7rem; color: var(--muted); }
+.card-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .9rem; }
+.card h3 { margin-top: .9rem; font-size: 1.1rem; line-height: 1.3; font-weight: 650; }
+.card p { margin-top: .5rem; color: var(--muted); font-size: .9rem; flex: 1; }
+.card .result { margin-top: 1.1rem; font-size: .82rem; color: var(--accent); }
+.card .result::before { content: "↳ "; opacity: .7; }
+.card-open { margin-top: .9rem; display: inline-flex; align-items: center; gap: .45rem; align-self: flex-start; font-weight: 600; font-size: .88rem; }
+.card-open::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.card-open svg { width: 16px; height: 16px; transition: transform .2s; }
+.card:hover .card-open svg { transform: translateX(3px); }
+
+/* ===== Modal ===== */
+dialog.case {
+  width: min(820px, 100% - 1.5rem); max-height: min(92vh, 980px); padding: 0; border-radius: 16px;
+  border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); box-shadow: 0 30px 80px -20px rgb(0 0 0 / .8);
+  overflow: auto;
+}
+dialog.case::backdrop { background: rgb(2 6 15 / .78); backdrop-filter: blur(3px); }
+html:has(dialog[open]) { overflow: hidden; }
+.case-inner { padding: 1.5rem; }
+@media (min-width: 640px) { .case-inner { padding: 2rem; } }
+.case-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.case-top h3 { margin-top: .6rem; font-size: clamp(1.35rem, 3vw, 1.7rem); letter-spacing: -.02em; font-weight: 650; }
+.case-dl { margin-top: 1.8rem; display: grid; gap: 1.5rem; }
+.case-dl > div { display: grid; gap: .5rem; }
+@media (min-width: 640px) { .case-dl > div { grid-template-columns: 8.5rem 1fr; gap: 1.5rem; } }
+.case-dl dt { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); padding-top: .15rem; }
+.case-dl dt span { color: var(--muted); margin-right: .4rem; }
+.case-dl dd { color: var(--muted); font-size: .94rem; }
+.case-dl dd ul { display: grid; gap: .4rem; }
+.case-dl dd li { position: relative; padding-left: 1.1rem; }
+.case-dl dd li::before { content: "▹"; position: absolute; left: 0; color: var(--accent); }
+.case-dl dd ul.stack { display: flex; flex-wrap: wrap; gap: .45rem; }
+.stack li { padding: .3rem .6rem !important; border: 1px solid var(--line-strong); border-radius: 6px; color: var(--ink); font-size: .78rem; }
+.stack li::before { content: none !important; }
+.case-dl .res li { color: var(--ink); font-weight: 600; }
+.case-dl .res li::before { content: "✓"; color: var(--ok); }
+.case-note { margin-top: 1.8rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .74rem; color: var(--muted); }
+.toolkit { margin-top: .6rem; font-size: .8rem; color: var(--muted); }
+
+/* Flow diagram */
+.flow { margin-top: 1.5rem; padding: 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 22px 22px; }
+.flow ol { display: flex; flex-direction: column; align-items: stretch; }
+.stage { flex: 1; min-width: 0; padding: .65rem .8rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface); }
+.stage.engine { border-color: var(--accent); background: var(--accent-soft); box-shadow: var(--glow); }
+.stage b { display: block; font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.stage.engine b { color: var(--accent); }
+.stage ul { margin-top: .25rem; display: grid; gap: .1rem; }
+.stage li { font-size: .8rem; line-height: 1.35; color: var(--ink); }
+.link { align-self: center; width: 2px; height: 22px;
+  background-image: linear-gradient(to bottom, var(--accent) 50%, transparent 0); background-size: 2px 8px; animation: flowv .8s linear infinite; }
+@media (min-width: 640px) {
+  .flow ol { flex-direction: row; align-items: center; }
+  .link { width: 26px; height: 2px; flex: none; background-image: linear-gradient(to right, var(--accent) 50%, transparent 0); background-size: 8px 2px; animation-name: flowh; }
+}
+@keyframes flowv { to { background-position: 0 8px; } }
+@keyframes flowh { to { background-position: 8px 0; } }
+
+/* ===== Experience ===== */
+.timeline { position: relative; margin-left: .4rem; border-left: 1px solid var(--line-strong); }
+.role-item { position: relative; padding: 0 0 2.4rem 1.8rem; }
+.role-item:last-child { padding-bottom: 0; }
+.role-item::before { content: ""; position: absolute; left: -7px; top: .35rem; width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--accent); background: var(--bg); }
+.role-item.current::before { background: var(--accent); box-shadow: 0 0 14px var(--accent); }
+.period { font-size: .74rem; letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
+.role-item h3 { margin-top: .35rem; font-size: 1.2rem; font-weight: 650; }
+.org { color: var(--muted); font-size: .88rem; }
+.role-item ul { margin-top: .75rem; display: grid; gap: .45rem; max-width: 50rem; }
+.role-item li { position: relative; padding-left: 1.2rem; color: var(--muted); font-size: .93rem; }
+.role-item li::before { content: "$"; position: absolute; left: 0; color: var(--accent); font-family: ui-monospace, Consolas, monospace; font-size: .8rem; top: .12rem; }
+
+/* ===== Skills ===== */
+.legend { display: flex; align-items: center; gap: .5rem; margin: -1.4rem 0 1.6rem; font-size: .78rem; color: var(--muted); }
+.legend i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.skill-grid { display: grid; gap: 1.1rem; }
+@media (min-width: 800px) { .skill-grid { grid-template-columns: repeat(2, 1fr); } }
+.panel { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 1.35rem; }
+.panel h3 { font-size: 1rem; font-weight: 650; display: flex; align-items: center; gap: .55rem; }
+.panel h3 .mono { color: var(--accent); font-size: .75rem; font-weight: 500; }
+.skills { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
+.skills li { padding: .32rem .62rem; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+.skills li.top { color: var(--ink); border-color: var(--accent-line); background: var(--accent-soft); display: inline-flex; align-items: center; gap: .4rem; }
+.skills li.top::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+
+/* ===== Recognition ===== */
+.awards { display: grid; gap: 1.1rem; }
+@media (min-width: 700px) { .awards { grid-template-columns: repeat(2, 1fr); } }
+.award { display: flex; gap: 1rem; padding: 1.35rem; border: 1px solid var(--accent-line); border-radius: 14px; background: linear-gradient(135deg, var(--accent-soft), transparent 60%), var(--surface); }
+.award-icon { display: grid; place-items: center; width: 46px; height: 46px; flex: none; border-radius: 12px; background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-line); }
+.award-icon svg { width: 22px; height: 22px; }
+.award h3 { font-size: 1.02rem; font-weight: 650; }
+.award p { color: var(--muted); font-size: .88rem; }
+.award .when { margin-top: .4rem; color: var(--accent); font-size: .76rem; }
+.cert-grid { margin-top: 2rem; display: grid; gap: 1.5rem; }
+@media (min-width: 800px) { .cert-grid { grid-template-columns: 2fr 1fr; } }
+.list-title { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: .8rem; }
+.list { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.list li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .85rem 1.1rem; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.list li:last-child { border-bottom: 0; }
+.list li span:first-child { display: flex; align-items: center; gap: .65rem; }
+.list svg { width: 17px; height: 17px; color: var(--accent); flex: none; }
+.list .yr { color: var(--muted); font-size: .76rem; white-space: nowrap; }
+
+/* ===== Education ===== */
+.edu { display: grid; gap: 1.5rem; }
+@media (min-width: 800px) { .edu { grid-template-columns: 1fr 2fr; align-items: start; } }
+.edu-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1.5rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.edu-list li:first-child { border-top: 1px solid var(--line); }
+.edu-list strong { display: block; font-weight: 600; font-size: .95rem; }
+.edu-list span { color: var(--muted); font-size: .88rem; }
+.edu-list .yr { font-size: .76rem; align-self: center; }
+
+/* ===== Contact ===== */
+.contact-grid { display: grid; gap: 2.5rem; }
+@media (min-width: 1000px) { .contact-grid { grid-template-columns: 1.1fr 1fr; gap: 3.5rem; } }
+.email-row { margin-top: 2rem; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.email-link { display: inline-flex; align-items: center; gap: .55rem; font-size: clamp(1rem, 2vw, 1.15rem); text-decoration: underline; text-decoration-color: var(--accent-line); text-underline-offset: 5px; word-break: break-all; }
+.email-link:hover { text-decoration-color: var(--accent); }
+.email-link svg { width: 20px; height: 20px; color: var(--accent); flex: none; }
+.copy-btn { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .75rem; border-radius: 8px; border: 1px solid var(--line-strong); font-size: .78rem; color: var(--muted); }
+.copy-btn:hover { color: var(--ink); border-color: var(--accent-line); }
+.copy-btn svg { width: 15px; height: 15px; }
+.links { margin-top: 1.6rem; display: grid; gap: .8rem; }
+.links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1rem; }
+.links .k { width: 5.5rem; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.links a { display: inline-flex; align-items: center; gap: .35rem; text-decoration: underline; text-decoration-color: var(--accent-line); text-underline-offset: 5px; }
+.links a:hover { text-decoration-color: var(--accent); color: var(--accent); }
+.links svg { width: 15px; height: 15px; }
+form.panel { padding: 1.6rem; }
+form label { display: block; margin-top: 1rem; font-size: .85rem; color: var(--muted); }
+form input, form textarea { display: block; width: 100%; margin-top: .4rem; padding: .7rem .85rem; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--bg-2); color: var(--ink); font-size: .95rem; }
+form textarea { resize: vertical; min-height: 7rem; }
+form input:focus, form textarea:focus { outline: none; border-color: var(--accent); box-shadow: var(--glow); }
+form .btn { margin-top: 1.3rem; }
+.form-note { margin-top: .8rem; font-size: .76rem; color: var(--muted); }
+
+/* ===== Footer ===== */
+.site-footer { border-top: 1px solid var(--line); padding: 2rem 0; font-size: .8rem; color: var(--muted); }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; }
+.footer-inner nav { display: flex; gap: 1.5rem; align-items: center; }
+.footer-inner a:hover { color: var(--accent); }
+.to-top { display: inline-flex; align-items: center; gap: .35rem; color: var(--ink); }
+.to-top svg { width: 14px; height: 14px; }
+
+/* ===== Scroll reveal (only once JS confirms it can reveal) ===== */
+.reveal-ready [data-reveal]:not(.in) { opacity: 0; transform: translateY(10px); pointer-events: none; }
+[data-reveal] { transition: opacity .6s ease, transform .6s ease; }
+
+/* ===== Extra motion ===== */
+#net { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .55; }
+:root[data-theme="light"] #net { opacity: .35; }
+.progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 70; pointer-events: none;
+  background: linear-gradient(90deg, var(--accent-2), var(--accent)); box-shadow: 0 0 10px var(--accent);
+  transform-origin: 0 50%; transform: scaleX(0); }
+
+/* Glitch on the accent word */
+.glitch { position: relative; display: inline-block; }
+.glitch::before, .glitch::after { content: attr(data-text); content: attr(data-text) / ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; }
+.glitch::before { color: #f472b6; transform: translate(-2px, 0); animation: glitchA 7s infinite steps(1); }
+.glitch::after { color: var(--accent-2); transform: translate(2px, 0); animation: glitchB 7s infinite steps(1); }
+.hero h1:hover .glitch::before, .hero h1:hover .glitch::after { animation-duration: .9s; }
+@keyframes glitchA {
+  0%, 91%, 100% { opacity: 0; clip-path: inset(0 0 100% 0); }
+  92% { opacity: .85; clip-path: inset(10% 0 60% 0); transform: translate(-3px, -1px); }
+  94% { opacity: .85; clip-path: inset(55% 0 20% 0); transform: translate(3px, 1px); }
+  96% { opacity: .85; clip-path: inset(30% 0 45% 0); transform: translate(-2px, 0); }
+}
+@keyframes glitchB {
+  0%, 92%, 100% { opacity: 0; clip-path: inset(0 0 100% 0); }
+  93% { opacity: .85; clip-path: inset(65% 0 10% 0); transform: translate(3px, 0); }
+  95% { opacity: .85; clip-path: inset(15% 0 70% 0); transform: translate(-3px, 1px); }
+  97% { opacity: .85; clip-path: inset(40% 0 35% 0); transform: translate(2px, -1px); }
+}
+
+/* Hero entrance */
+.hero-grid > div > * { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+.hero-grid > div > :nth-child(2) { animation-delay: .08s; }
+.hero-grid > div > :nth-child(3) { animation-delay: .16s; }
+.hero-grid > div > :nth-child(4) { animation-delay: .24s; }
+.hero-grid > div > :nth-child(5) { animation-delay: .32s; }
+.hero-grid > div > :nth-child(6) { animation-delay: .4s; }
+.terminal { animation: rise .8s .2s cubic-bezier(.2,.7,.2,1) both, termGlow 4s 1s ease-in-out infinite; }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes termGlow { 0%, 100% { box-shadow: var(--shadow); } 50% { box-shadow: var(--shadow), 0 0 40px -12px var(--accent); } }
+.term-bar i:nth-child(1) { background: #f87171; } .term-bar i:nth-child(2) { background: #fbbf24; } .term-bar i:nth-child(3) { background: #4ade80; }
+.avatar::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--accent); animation: ping 2.6s cubic-bezier(0,0,.2,1) infinite; }
+@keyframes ping { from { transform: scale(1); opacity: .7; } to { transform: scale(1.45); opacity: 0; } }
+.dot { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 50% { box-shadow: 0 0 2px var(--ok); opacity: .6; } }
+.brand-mark { animation: markGlow 3.5s ease-in-out infinite; }
+@keyframes markGlow { 50% { box-shadow: 0 0 0 1px var(--accent-line), 0 0 22px -2px var(--accent); } }
+
+/* Primary button shine */
+.btn-primary { position: relative; overflow: hidden; }
+.btn-primary::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: 0;
+  background: linear-gradient(100deg, transparent, rgb(255 255 255 / .45), transparent); transform: translateX(-160%) skewX(-20deg);
+  animation: shine 4.5s 1.5s ease-in-out infinite; pointer-events: none; }
+.btn-primary:hover::after { animation-duration: 1.2s; }
+@keyframes shine { 0% { transform: translateX(-160%) skewX(-20deg); } 30%, 100% { transform: translateX(330%) skewX(-20deg); } }
+.btn:active { transform: translateY(1px) scale(.98); }
+
+/* Stack ticker */
+.ticker { margin-top: 2.75rem; margin-bottom: -3rem; border-top: 1px solid var(--line); overflow: hidden; padding: .8rem 0; font-size: .76rem; color: var(--muted);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker-track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
+.ticker:hover .ticker-track { animation-play-state: paused; }
+.ticker span { padding: 0 1.4rem; white-space: nowrap; }
+.ticker span::before { content: "◆"; color: var(--accent); margin-right: 1.4rem; font-size: .6rem; vertical-align: 1px; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Generic in-view staggering */
+[data-anim] > * { transition: opacity .55s ease, transform .55s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * 70ms); }
+.anim-ready [data-anim]:not(.in-view) > * { opacity: 0; transform: translateY(18px) scale(.98); }
+.metrics.in-view .metric::before { animation: barGrow 1.2s .3s ease-out backwards; }
+@keyframes barGrow { from { width: 0; } to { width: 28px; } }
+.metric { transition: background .25s, opacity .55s ease calc(var(--i, 0) * 70ms), transform .55s cubic-bezier(.2,.7,.2,1) calc(var(--i, 0) * 70ms); overflow: hidden; }
+.metric:hover { background: var(--surface-2); }
+.metric:hover::before { width: 100%; transition: width .5s; }
+
+/* Card spotlight + tilt */
+.card { transform-style: preserve-3d; will-change: transform; }
+.card .spot { position: absolute; inset: 0; border-radius: 14px; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgb(34 211 238 / .13), transparent 60%); }
+.card:hover .spot { opacity: 1; }
+.card.tilting { transition: border-color .25s, box-shadow .25s; }
+
+/* Timeline draw */
+.timeline { border-left-color: transparent; }
+.timeline::before { content: ""; position: absolute; left: -1px; top: 0; bottom: 0; width: 1px; background: linear-gradient(var(--accent), var(--line-strong));
+  transform-origin: top; transform: scaleY(1); transition: transform 1.6s cubic-bezier(.2,.7,.2,1); }
+.anim-ready .timeline:not(.in-view)::before { transform: scaleY(0); }
+.role-item.current::after { content: ""; position: absolute; left: -7px; top: .35rem; width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--accent); animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite; }
+
+/* Skill chips */
+.panel.in .skills li { animation: chipIn .45s both; animation-delay: calc(var(--i, 0) * 45ms + .15s); }
+@keyframes chipIn { from { opacity: 0; transform: translateY(8px) scale(.9); } to { opacity: 1; transform: none; } }
+.skills li { transition: transform .2s, border-color .2s, color .2s; }
+.skills li:hover { transform: translateY(-2px); border-color: var(--accent-line); color: var(--ink); }
+.panel { transition: border-color .25s, box-shadow .25s; }
+.panel:hover { border-color: var(--accent-line); box-shadow: var(--glow); }
+.award-icon { position: relative; overflow: hidden; }
+.award-icon::after { content: ""; position: absolute; inset: -50%; background: linear-gradient(115deg, transparent 40%, rgb(255 255 255 / .35) 50%, transparent 60%); animation: sheen 5s ease-in-out infinite; }
+@keyframes sheen { 0%, 60% { transform: translateX(-60%); } 100% { transform: translateX(60%); } }
+.award, .list li { transition: transform .25s, background .25s; }
+.award:hover { transform: translateY(-3px); }
+.list li:hover { background: var(--accent-soft); }
+
+/* Modal + flow */
+dialog.case[open] { animation: pop .35s cubic-bezier(.2,.8,.2,1); }
+dialog.case[open]::backdrop { animation: fade .3s ease; }
+@keyframes pop { from { opacity: 0; transform: translateY(14px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } }
+dialog.case[open] .flow li { animation: stageIn .5s both; }
+dialog.case[open] .flow li:nth-child(2) { animation-delay: .25s; } dialog.case[open] .flow li:nth-child(3) { animation-delay: .45s; }
+dialog.case[open] .flow li:nth-child(4) { animation-delay: .7s; } dialog.case[open] .flow li:nth-child(5) { animation-delay: .9s; }
+dialog.case[open] .flow li:nth-child(6) { animation-delay: 1.15s; } dialog.case[open] .flow li:nth-child(7) { animation-delay: 1.35s; }
+@keyframes stageIn { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: none; } }
+.stage.engine { animation: enginePulse 2.4s 1.5s ease-in-out infinite; }
+@keyframes enginePulse { 50% { box-shadow: 0 0 0 1px var(--accent), 0 0 34px -4px var(--accent); } }
+.typed-caret::after { content: "▌"; color: var(--accent); animation: blink .8s steps(1) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #net, .progress, .glitch::before, .glitch::after, .card .spot { display: none; }
+  .anim-ready [data-anim]:not(.in-view) > * { opacity: 1; transform: none; }
+  .anim-ready .timeline:not(.in-view)::before { transform: none; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal-ready [data-reveal]:not(.in) { opacity: 1; transform: none; }
+  .js-typing .term-step { opacity: 1; }
+  .scanline { display: none; }
+}
+@media print {
+  .backdrop, .site-header, .scanline, .filters, form, .copy-btn { display: none !important; }
+  body { background: #fff; color: #000; }
+}
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"><canvas id="net"></canvas></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Inline SVG icons, referenced with <use>. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5Z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark mono" aria-hidden="true">SS</span>
+      <span class="brand-name">Sarvesh Singh<small class="mono">SOAR · AI automation</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#recognition">Recognition</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" id="theme-toggle" aria-label="Switch to light theme">
+        <svg class="theme-sun"><use href="#i-sun"/></svg>
+        <svg class="theme-moon"><use href="#i-moon"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Primary mobile" hidden>
+    <ul class="container">
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#recognition">Recognition</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- ===== Hero ===== -->
+  <section id="top" class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <p class="status mono"><span class="dot" aria-hidden="true"></span><strong>Open to opportunities</strong> · SOAR · Security automation · AI security</p>
+        <h1 id="hero-title">Sarvesh <span class="accent glitch" data-text="Singh">Singh</span></h1>
+        <p class="role mono">SOAR &amp; AI/Automation Engineer</p>
+        <p class="statement">I automate security operations so analysts spend time on <mark>judgment</mark>, not busywork.</p>
+        <p class="where">
+          <svg aria-hidden="true"><use href="#i-pin"/></svg>
+          <span>Gurgaon, India</span><span aria-hidden="true">·</span><strong>Open to remote and relocation</strong>
+        </p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="Sarvesh_Singh_Resume.pdf" download><svg aria-hidden="true"><use href="#i-dl"/></svg>Download Resume (PDF)</a>
+          <a class="btn" href="#work">View Work<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="mailto:sarveshsingh1322@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email Me</a>
+        </div>
+      </div>
+
+      <aside class="terminal" aria-label="Profile summary">
+        <div class="scanline" aria-hidden="true"></div>
+        <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">sarvesh@soc: ~</span></div>
+        <div class="term-body mono">
+          <div class="term-id">
+            <div class="avatar"><img src="assets/headshot.webp" alt="Portrait of Sarvesh Singh" width="84" height="84" fetchpriority="high"></div>
+            <div>
+              <p class="name">Sarvesh Singh</p>
+              <p class="tag">SOAR &amp; AI/Automation Engineer</p>
+              <p class="tag"><span class="chip chip-accent" style="margin-top:.4rem"><span class="dot" aria-hidden="true"></span>Deloitte · Feb 2023 – Present</span></p>
+            </div>
+          </div>
+          <div class="term-step"><p class="term-line"><span class="prompt">$</span> whoami</p><p class="term-out">SOC L1 → SOC L2 → <b>SOAR &amp; AI Automation</b></p></div>
+          <div class="term-step"><p class="term-line"><span class="prompt">$</span> ls ./stack</p><p class="term-out"><span class="tok">cortex-xsoar</span>  <span class="tok">security-copilot</span>  <span class="tok">copilot-studio</span>  <span class="tok">azure-ai-foundry</span>  <span class="tok">sentinel</span></p></div>
+          <div class="term-step"><p class="term-line"><span class="prompt">$</span> cat awards.log</p><p class="term-out"><b>Outstanding Performance Award</b> · Jul 2026</p></div>
+          <div class="term-step"><p class="term-line"><span class="prompt">$</span> <span class="cursor" aria-hidden="true"></span></p></div>
+        </div>
+      </aside>
+    </div>
+    <div class="ticker mono" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Cortex XSOAR</span><span>Security Copilot</span><span>Copilot Studio</span><span>Azure AI Foundry</span><span>Microsoft Sentinel</span><span>KQL</span><span>Python</span><span>MITRE ATT&amp;CK</span><span>Defender XDR</span><span>Proofpoint</span><span>ServiceNow</span><span>Splunk</span>
+        <span>Cortex XSOAR</span><span>Security Copilot</span><span>Copilot Studio</span><span>Azure AI Foundry</span><span>Microsoft Sentinel</span><span>KQL</span><span>Python</span><span>MITRE ATT&amp;CK</span><span>Defender XDR</span><span>Proofpoint</span><span>ServiceNow</span><span>Splunk</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Impact ===== -->
+  <section id="impact" class="impact" aria-labelledby="impact-title">
+    <div class="container">
+      <div class="impact-head">
+        <div>
+          <p class="eyebrow mono">01 · Impact</p>
+          <h2 id="impact-title">Measured results</h2>
+        </div>
+        <p>Time and noise removed from day-to-day security operations.</p>
+      </div>
+      <ul class="metrics" data-anim>
+        <li class="metric">
+          <p class="metric-value mono"><span class="num" data-count="3" aria-hidden="true">3</span><span class="unit" aria-hidden="true">h</span><span class="sr-only">3 hours</span></p>
+          <p class="metric-label">saved per shift</p>
+          <p class="metric-source mono">Phishing triage agent</p>
+        </li>
+        <li class="metric">
+          <p class="metric-value mono"><span class="num" data-count="90" aria-hidden="true">90</span><span class="unit" aria-hidden="true">%</span><span class="sr-only">90 percent</span></p>
+          <p class="metric-label">fewer false positives</p>
+          <p class="metric-source mono">Phishing triage agent</p>
+        </li>
+        <li class="metric">
+          <p class="metric-value mono"><span class="num" aria-hidden="true">15→<span data-count="2" data-from="15">2</span></span><span class="unit" aria-hidden="true">min</span><span class="sr-only">15 minutes down to 2 minutes</span></p>
+          <p class="metric-label">shift handover time</p>
+          <p class="metric-source mono">IR Automated Handover Agent</p>
+        </li>
+        <li class="metric">
+          <p class="metric-value mono"><span class="num" aria-hidden="true"><span data-count="15">15</span>–<span data-count="20">20</span></span><span class="unit" aria-hidden="true">min</span><span class="sr-only">15 to 20 minutes</span></p>
+          <p class="metric-label">saved in triage</p>
+          <p class="metric-source mono">Incident response triage agent</p>
+        </li>
+        <li class="metric">
+          <p class="metric-value mono"><span class="num" data-count="2" aria-hidden="true">2</span><span class="unit" aria-hidden="true">h</span><span class="sr-only">2 hours</span></p>
+          <p class="metric-label">saved per day</p>
+          <p class="metric-source mono">Similar-domain analysis playbook</p>
+        </li>
+        <li class="metric">
+          <p class="metric-value mono"><span class="num" data-count="40" aria-hidden="true">40</span><span class="unit" aria-hidden="true">min</span><span class="sr-only">40 minutes</span></p>
+          <p class="metric-label">saved per day</p>
+          <p class="metric-source mono">Leaked client credentials playbook</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Work ===== -->
+  <section id="work" class="section" aria-labelledby="work-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow mono">02 · Featured work</p>
+        <h2 id="work-title" class="section-title">Playbooks, agents and detections</h2>
+        <p class="section-intro">Each project is described generically. Diagrams are simplified flows, not real architecture.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter projects by tag">
+          <button class="filter mono" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter mono" type="button" data-filter="soar" aria-pressed="false">SOAR</button>
+          <button class="filter mono" type="button" data-filter="ai" aria-pressed="false">AI Agents</button>
+          <button class="filter mono" type="button" data-filter="detection" aria-pressed="false">Detection</button>
+          <button class="filter mono" type="button" data-filter="intel" aria-pressed="false">Threat Intel</button>
+        </div>
+        <p class="count mono" id="work-count" role="status" aria-live="polite">8 projects</p>
+      </div>
+
+      <ul class="cards" id="cards" data-anim>
+        <li data-tags="soar">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-01</span><span class="chip">SOAR</span></div>
+            <h3>Cortex XSOAR playbooks</h3>
+            <p>Automated response for malware, suspicious sign-in and custom detection rule incidents, plus custom playbooks for leaked credentials and similar domains.</p>
+            <p class="result mono">2 h/day + 40 min/day saved</p>
+            <button class="card-open" type="button" data-case="case-xsoar" aria-haspopup="dialog">View case study<span class="sr-only">: Cortex XSOAR playbooks</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+        <li data-tags="ai">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-02</span><span class="chip">AI Agents</span></div>
+            <h3>Phishing triage agent</h3>
+            <p>A custom agent that triages emails Proofpoint could not classify and records a verdict.</p>
+            <p class="result mono">3 h/shift saved · 90% fewer false positives</p>
+            <button class="card-open" type="button" data-case="case-phishing" aria-haspopup="dialog">View case study<span class="sr-only">: Phishing triage agent</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+        <li data-tags="ai">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-03</span><span class="chip">AI Agents</span></div>
+            <h3>IR Automated Handover Agent</h3>
+            <p>Pulls data from ServiceNow, Teams and email and prepares the shift-handover email, even during high-severity alerts.</p>
+            <p class="result mono">Handover 15 → 2 min</p>
+            <button class="card-open" type="button" data-case="case-handover" aria-haspopup="dialog">View case study<span class="sr-only">: IR Automated Handover Agent</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+        <li data-tags="ai">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-04</span><span class="chip">AI Agents</span></div>
+            <h3>Incident response triage agent</h3>
+            <p>Performs L1 work (SOP checks, evidence gathering and triage) so L2 analysts get a clear picture of each incident.</p>
+            <p class="result mono">15–20 min saved in triage</p>
+            <button class="card-open" type="button" data-case="case-irtriage" aria-haspopup="dialog">View case study<span class="sr-only">: Incident response triage agent</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+        <li data-tags="ai intel">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-05</span><span class="chip">AI Agents · Threat Intel</span></div>
+            <h3>Threat intelligence agent</h3>
+            <p>Scans cyber news, blogs and forums hourly and alerts incident response to critical and zero-day threats relevant to clients.</p>
+            <p class="result mono">Scans every hour · CVE dashboard</p>
+            <button class="card-open" type="button" data-case="case-intel" aria-haspopup="dialog">View case study<span class="sr-only">: Threat intelligence agent</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+        <li data-tags="ai">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-06</span><span class="chip">AI Agents</span></div>
+            <h3>Threat hunting agent</h3>
+            <p>Generates a weekly ServiceNow report of critical assets needing fixes and flags vulnerability (VIT) tickets assigned to the wrong groups.</p>
+            <p class="result mono">Weekly critical-asset report</p>
+            <button class="card-open" type="button" data-case="case-hunting" aria-haspopup="dialog">View case study<span class="sr-only">: Threat hunting agent</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+        <li data-tags="ai soar">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-07</span><span class="chip chip-accent"><span class="dot" aria-hidden="true"></span>In production</span></div>
+            <h3>Security Copilot risky-user triage</h3>
+            <p>A risky-user triage workflow with KQL enrichment, structured evidence, verdict-validation schemas and analyst-approved containment.</p>
+            <p class="result mono">Running in production</p>
+            <button class="card-open" type="button" data-case="case-copilot" aria-haspopup="dialog">View case study<span class="sr-only">: Security Copilot risky-user triage</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+        <li data-tags="detection">
+          <article class="card">
+            <div class="card-id mono"><span>CASE-08</span><span class="chip">Detection</span></div>
+            <h3>Detection engineering</h3>
+            <p>Custom detections mapped to MITRE ATT&amp;CK, and Sentinel log-source health monitored against historical ingestion patterns.</p>
+            <p class="result mono">Catches degraded feeds fixed thresholds miss</p>
+            <button class="card-open" type="button" data-case="case-detection" aria-haspopup="dialog">View case study<span class="sr-only">: Detection engineering</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section id="experience" class="section" aria-labelledby="experience-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow mono">03 · Experience</p>
+        <h2 id="experience-title" class="section-title">Deloitte, February 2023 – Present</h2>
+        <p class="section-intro">Cybersecurity Operations &amp; Automation. Nearly four years, three roles.</p>
+      </div>
+      <ol class="timeline" data-line>
+        <li class="role-item current" data-reveal>
+          <p class="period mono">2026 – Present</p>
+          <h3>SOAR &amp; AI Automation Engineer</h3>
+          <p class="org">Deloitte</p>
+          <ul>
+            <li>Build Cortex XSOAR playbooks and AI agents with Copilot Studio, Security Copilot and custom Python agents on Azure AI Foundry.</li>
+            <li>Run a Security Copilot risky-user triage workflow in production with analyst-approved containment.</li>
+            <li>Delivered a threat and risk reporting platform with executive dashboards and ServiceNow and Microsoft security integrations; fixed CodeQL findings with regression tests.</li>
+          </ul>
+        </li>
+        <li class="role-item" data-reveal>
+          <p class="period mono">2024 – 2026</p>
+          <h3>SOC L2 Analyst</h3>
+          <p class="org">Deloitte</p>
+          <ul>
+            <li>Handled multiple major security incidents: investigation, coordination and escalation.</li>
+          </ul>
+        </li>
+        <li class="role-item" data-reveal>
+          <p class="period mono">2023 – 2024</p>
+          <h3>SOC L1 Analyst</h3>
+          <p class="org">Deloitte</p>
+          <ul>
+            <li>Joined Deloitte security operations in February 2023, starting the progression from SOC L1 to L2 to automation engineering.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="section" aria-labelledby="skills-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow mono">04 · Skills</p>
+        <h2 id="skills-title" class="section-title">Tools and techniques</h2>
+      </div>
+      <p class="legend mono"><i aria-hidden="true"></i>Most used</p>
+      <div class="skill-grid">
+        <div class="panel" data-reveal>
+          <h3><span class="mono" aria-hidden="true">[01]</span>SOAR &amp; Automation</h3>
+          <ul class="skills mono">
+            <li class="top">Cortex XSOAR<span class="sr-only"> (most used)</span></li><li>SOAR playbooks</li><li>AI agents</li><li>Copilot Studio</li>
+            <li class="top">Azure AI Foundry<span class="sr-only"> (most used)</span></li><li>Security Copilot</li><li>REST APIs</li><li>Microsoft Graph</li><li>ServiceNow integration</li>
+          </ul>
+        </div>
+        <div class="panel" data-reveal>
+          <h3><span class="mono" aria-hidden="true">[02]</span>Security Operations</h3>
+          <ul class="skills mono">
+            <li>Detection engineering</li><li>MITRE ATT&amp;CK</li><li>SIEM</li><li>Incident response</li>
+            <li>SOC triage</li><li>Phishing triage</li><li>Threat intelligence</li><li>Threat hunting</li>
+          </ul>
+        </div>
+        <div class="panel" data-reveal>
+          <h3><span class="mono" aria-hidden="true">[03]</span>Platforms</h3>
+          <ul class="skills mono">
+            <li class="top">Microsoft Sentinel<span class="sr-only"> (most used)</span></li><li>Splunk</li><li>Defender XDR</li><li>Entra ID</li><li>Purview</li>
+            <li>Proofpoint</li><li>CrowdStrike</li><li>Wiz</li><li>Axonius</li><li>Armis</li>
+          </ul>
+        </div>
+        <div class="panel" data-reveal>
+          <h3><span class="mono" aria-hidden="true">[04]</span>Engineering</h3>
+          <ul class="skills mono">
+            <li class="top">Python<span class="sr-only"> (most used)</span></li><li class="top">KQL<span class="sr-only"> (most used)</span></li><li>TypeScript</li><li>Node.js</li>
+            <li>React/Next.js</li><li>Git/GitHub</li><li>CodeQL</li><li>RBAC</li><li>Entra SSO</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Recognition ===== -->
+  <section id="recognition" class="section" aria-labelledby="recognition-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow mono">05 · Recognition</p>
+        <h2 id="recognition-title" class="section-title">Awards and certifications</h2>
+      </div>
+      <h3 class="sr-only">Awards</h3>
+      <ul class="awards">
+        <li class="award" data-reveal>
+          <span class="award-icon" aria-hidden="true"><svg><use href="#i-award"/></svg></span>
+          <div><h3>Outstanding Performance Award</h3><p>Deloitte</p><p class="when mono">July 2026</p></div>
+        </li>
+        <li class="award" data-reveal>
+          <span class="award-icon" aria-hidden="true"><svg><use href="#i-award"/></svg></span>
+          <div><h3>Applause Award</h3><p>Deloitte</p><p class="when mono">May 2024 · Nov 2025</p></div>
+        </li>
+      </ul>
+      <div class="cert-grid">
+        <div data-reveal>
+          <h3 class="list-title mono">Certifications</h3>
+          <ul class="list">
+            <li><span><svg aria-hidden="true"><use href="#i-shield"/></svg>Cisco Endpoint Security</span><span class="yr mono">2025</span></li>
+            <li><span><svg aria-hidden="true"><use href="#i-shield"/></svg>Cisco Cyber Threat Management</span><span class="yr mono">2025</span></li>
+            <li><span><svg aria-hidden="true"><use href="#i-shield"/></svg>Proofpoint AI Email Security Specialist</span><span class="yr mono">2025</span></li>
+            <li><span><svg aria-hidden="true"><use href="#i-shield"/></svg>Proofpoint Cybersecurity Leadership</span><span class="yr mono">2025</span></li>
+          </ul>
+        </div>
+        <div data-reveal>
+          <h3 class="list-title mono">Training</h3>
+          <ul class="list">
+            <li><span>Splunk Engineering Bootcamp, Deloitte</span><span class="yr mono">2024</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education ===== -->
+  <section id="education" class="section" aria-labelledby="education-title">
+    <div class="container edu">
+      <div data-reveal>
+        <p class="eyebrow mono">06 · Education</p>
+        <h2 id="education-title" class="section-title">Education</h2>
+      </div>
+      <ul class="edu-list" data-reveal>
+        <li><div><strong>Master of Computer Application (MCA)</strong><span>Chandigarh University, Gharuan, Punjab</span></div><span class="yr mono">Jun 2022 – Jun 2024</span></li>
+        <li><div><strong>Bachelor of Computer Application (BCA)</strong><span>Chandigarh University, Gharuan, Punjab</span></div><span class="yr mono">Aug 2019 – Apr 2022</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section" aria-labelledby="contact-title">
+    <div class="container contact-grid">
+      <div data-reveal>
+        <p class="eyebrow mono">07 · Contact</p>
+        <h2 id="contact-title" class="section-title">Let's talk security automation</h2>
+        <p class="section-intro">Hiring for SOAR, security automation or AI security engineering in India or remotely? I'm open to remote roles and relocation.</p>
+        <div class="email-row">
+          <a class="email-link mono" href="mailto:sarveshsingh1322@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>sarveshsingh1322@gmail.com</a>
+          <button class="copy-btn mono" type="button" id="copy-email"><svg aria-hidden="true"><use href="#i-copy"/></svg><span>Copy email</span></button>
+          <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+        </div>
+        <ul class="links">
+          <li><span class="k mono">LinkedIn</span><a href="https://www.linkedin.com/in/sarveshsingh1322/" target="_blank" rel="noopener noreferrer">linkedin.com/in/sarveshsingh1322<svg aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+          <li><span class="k mono">GitHub</span><a href="https://github.com/shavy4452" target="_blank" rel="noopener noreferrer">github.com/shavy4452<svg aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+          <li><span class="k mono">Based in</span><span>Gurgaon, India · Open to remote and relocation</span></li>
+        </ul>
+      </div>
+      <form class="panel" id="contact-form" aria-labelledby="form-title" data-reveal>
+        <h3 id="form-title">Send a message</h3>
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required>
+        <label for="f-message">Message</label>
+        <textarea id="f-message" name="message" rows="4" required></textarea>
+        <button class="btn btn-primary" type="submit"><svg aria-hidden="true"><use href="#i-mail"/></svg>Open in email app</button>
+        <p class="form-note">This opens your email app with the message filled in. Nothing is sent or stored by this site.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>Project descriptions are simplified and exclude confidential details.</p>
+    <nav aria-label="Footer">
+      <span>© <span id="year">2026</span> Sarvesh Singh</span>
+      <a class="to-top" href="#top">Back to top<svg aria-hidden="true"><use href="#i-up"/></svg></a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ===== Case study modal ===== -->
+<dialog class="case" id="case-dialog" aria-labelledby="case-title">
+  <div class="case-inner">
+    <div class="case-top">
+      <div>
+        <p class="eyebrow mono" id="case-eyebrow"></p>
+        <h3 id="case-title"></h3>
+      </div>
+      <button class="icon-btn" type="button" id="case-close" aria-label="Close case study"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div id="case-body"></div>
+    <p class="case-note mono">Simplified flow. Excludes confidential details.</p>
+  </div>
+</dialog>
+
+<!-- Case study content. Each template fills the modal. -->
+<template id="case-xsoar" data-title="Cortex XSOAR playbooks" data-eyebrow="CASE-01 · SOAR">
+  <figure class="flow"><figcaption class="sr-only">Flow: malware, suspicious sign-in, custom detection, leaked credentials or similar-domain input, into a Cortex XSOAR playbook, producing automated response and analysis results.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>Malware</li><li>Suspicious sign-in</li><li>Custom detection</li><li>Leaked credentials</li><li>Similar domain</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Playbook</b><ul><li>Cortex XSOAR</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Output</b><ul><li>Automated response</li><li>Analysis results</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>Common incident types and recurring checks, such as similar-domain analysis and leaked-credential reports, took repeated manual steps.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>Automated response playbooks for malware, suspicious sign-in and custom detection rule incidents.</li><li>Custom playbook for client credentials leaked via third-party providers.</li><li>Custom playbook for similar-domain analysis.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>Cortex XSOAR</li><li>SOAR playbooks</li></ul></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>Similar-domain analysis: 2 hours saved per day.</li><li>Leaked client credentials: 40 minutes saved per day.</li></ul></dd></div>
+  </dl>
+</template>
+
+<template id="case-phishing" data-title="Phishing triage agent" data-eyebrow="CASE-02 · AI Agents">
+  <figure class="flow"><figcaption class="sr-only">Flow: an email Proofpoint could not classify goes to the phishing triage agent, which records a verdict.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>Unclassified email (Proofpoint)</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Agent</b><ul><li>Phishing triage agent</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Output</b><ul><li>Recorded verdict</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>Emails that Proofpoint could not classify needed manual analyst triage.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>A custom agent picks up emails Proofpoint could not classify.</li><li>It triages each email and records a verdict.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>Proofpoint</li><li>AI agent</li></ul><p class="toolkit">Agent toolkit: Copilot Studio · Security Copilot · Python on Azure AI Foundry</p></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>3 hours saved per shift.</li><li>False positives cut by 90%.</li></ul></dd></div>
+  </dl>
+</template>
+
+<template id="case-handover" data-title="IR Automated Handover Agent" data-eyebrow="CASE-03 · AI Agents">
+  <figure class="flow"><figcaption class="sr-only">Flow: ServiceNow, Teams and email data go to the IR Automated Handover Agent, which prepares the shift-handover email.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>ServiceNow</li><li>Teams</li><li>Email</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Agent</b><ul><li>IR Automated Handover Agent</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Output</b><ul><li>Shift-handover email</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>Preparing the shift handover meant gathering updates from several sources, including while high-severity alerts were active.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>Pulls data from ServiceNow, Microsoft Teams and email.</li><li>Prepares the shift-handover email.</li><li>Keeps working during high-severity alerts.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>ServiceNow</li><li>Microsoft Teams</li><li>Email</li><li>AI agent</li></ul><p class="toolkit">Agent toolkit: Copilot Studio · Security Copilot · Python on Azure AI Foundry</p></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>Handover time cut from 15 minutes to 2 minutes.</li></ul></dd></div>
+  </dl>
+</template>
+
+<template id="case-irtriage" data-title="Incident response triage agent" data-eyebrow="CASE-04 · AI Agents">
+  <figure class="flow"><figcaption class="sr-only">Flow: an incident goes to the triage agent, which runs SOP checks, gathers evidence and triages, giving L2 a clear picture.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>Incident</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Agent</b><ul><li>SOP checks</li><li>Evidence gathering</li><li>Triage</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Output</b><ul><li>Clear picture for L2</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>L1 steps (SOP checks, evidence gathering and initial triage) had to be completed before L2 analysts could assess an incident.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>Runs SOP checks for the incident.</li><li>Gathers evidence.</li><li>Performs triage and hands L2 a clear picture of the incident.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>AI agent</li></ul><p class="toolkit">Agent toolkit: Copilot Studio · Security Copilot · Python on Azure AI Foundry</p></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>15–20 minutes saved in triage.</li></ul></dd></div>
+  </dl>
+</template>
+
+<template id="case-intel" data-title="Threat intelligence agent" data-eyebrow="CASE-05 · AI Agents · Threat Intel">
+  <figure class="flow"><figcaption class="sr-only">Flow: cyber news, blogs and forums are scanned hourly by the threat intelligence agent, which alerts incident response and updates a CVE dashboard.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>Cyber news</li><li>Blogs</li><li>Forums</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Agent · hourly</b><ul><li>Threat intelligence agent</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Output</b><ul><li>Alert to incident response</li><li>CVE dashboard</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>The intelligence team is not 24/7, so critical and zero-day threats could surface outside their hours.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>Scans cyber news, blogs and forums every hour.</li><li>Alerts incident response to critical and zero-day threats relevant to clients.</li><li>A dashboard tracks CVEs.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>AI agent</li><li>CVE tracking dashboard</li></ul><p class="toolkit">Agent toolkit: Copilot Studio · Security Copilot · Python on Azure AI Foundry</p></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>Incident response is alerted to relevant critical and zero-day threats without waiting for intel-team hours.</li><li>CVEs tracked in one dashboard.</li></ul></dd></div>
+  </dl>
+</template>
+
+<template id="case-hunting" data-title="Threat hunting agent" data-eyebrow="CASE-06 · AI Agents">
+  <figure class="flow"><figcaption class="sr-only">Flow: ServiceNow assets and vulnerability tickets go to the weekly threat hunting agent, which produces a critical-asset report and flags misassigned tickets.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>ServiceNow assets</li><li>VIT tickets</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Agent · weekly</b><ul><li>Threat hunting agent</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Output</b><ul><li>Critical-asset report</li><li>Misassigned-ticket flags</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>Critical assets needing fixes, and vulnerability (VIT) tickets assigned to the wrong groups, needed regular review.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>Generates a weekly ServiceNow report of critical assets needing fixes.</li><li>Flags VIT tickets assigned to the wrong groups.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>ServiceNow</li><li>AI agent</li></ul><p class="toolkit">Agent toolkit: Copilot Studio · Security Copilot · Python on Azure AI Foundry</p></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>Weekly report of critical assets needing fixes.</li><li>Misassigned VIT tickets flagged.</li></ul></dd></div>
+  </dl>
+</template>
+
+<template id="case-copilot" data-title="Security Copilot risky-user triage" data-eyebrow="CASE-07 · AI Agents · SOAR · In production">
+  <figure class="flow"><figcaption class="sr-only">Flow: a risky-user signal is enriched with KQL into structured evidence, Security Copilot gives a verdict that is schema-validated, an analyst approves, then containment runs.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>Risky-user signal</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Enrich</b><ul><li>KQL enrichment</li><li>Structured evidence</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Decide</b><ul><li>Security Copilot verdict</li><li>Schema validation</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Approve</b><ul><li>Analyst approval</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Act</b><ul><li>Containment</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>Risky-user alerts need enriched evidence and a validated verdict before any containment action.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>Enriches each risky user with KQL queries.</li><li>Packages the findings as structured evidence.</li><li>Validates the Security Copilot verdict against schemas.</li><li>Contains only after an analyst approves.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>Microsoft Security Copilot</li><li>KQL</li><li>Verdict-validation schemas</li></ul></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>Running in production.</li><li>Every containment is analyst-approved.</li></ul></dd></div>
+  </dl>
+</template>
+
+<template id="case-detection" data-title="Detection engineering" data-eyebrow="CASE-08 · Detection">
+  <figure class="flow"><figcaption class="sr-only">Flow: log sources and ATT&amp;CK techniques feed custom detections and ingestion-pattern health checks, producing ATT&amp;CK-mapped alerts and degraded-feed findings.</figcaption>
+    <ol aria-hidden="true">
+      <li class="stage"><b>Input</b><ul><li>Log sources</li><li>ATT&amp;CK techniques</li></ul></li>
+      <li class="link"></li>
+      <li class="stage engine"><b>Logic</b><ul><li>Custom detections</li><li>Ingestion-pattern health</li></ul></li>
+      <li class="link"></li>
+      <li class="stage"><b>Output</b><ul><li>ATT&amp;CK-mapped alerts</li><li>Degraded-feed findings</li></ul></li>
+    </ol>
+  </figure>
+  <dl class="case-dl">
+    <div><dt class="mono"><span>01</span>Problem</dt><dd>Detections need clear ATT&amp;CK coverage, and fixed thresholds can miss log feeds that degrade without stopping.</dd></div>
+    <div><dt class="mono"><span>02</span>Approach</dt><dd><ul><li>Authored custom detections mapped to MITRE ATT&amp;CK tactics and techniques.</li><li>Monitor Sentinel log-source health against each source's historical ingestion pattern.</li></ul></dd></div>
+    <div><dt class="mono"><span>03</span>Stack</dt><dd><ul class="stack mono"><li>Microsoft Sentinel</li><li>MITRE ATT&amp;CK</li></ul></dd></div>
+    <div><dt class="mono"><span>04</span>Result</dt><dd><ul class="res"><li>Detections mapped to ATT&amp;CK tactics and techniques.</li><li>Degraded feeds caught that fixed thresholds miss.</li></ul></dd></div>
+  </dl>
+</template>
+
+<script>
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  var reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+
+  document.getElementById("year").textContent = String(new Date().getFullYear());
+
+  /* ---- Theme ---- */
+  var themeBtn = document.getElementById("theme-toggle");
+  function syncThemeLabel() {
+    themeBtn.setAttribute("aria-label", root.dataset.theme === "light" ? "Switch to dark theme" : "Switch to light theme");
+  }
+  syncThemeLabel();
+  themeBtn.addEventListener("click", function () {
+    root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    syncThemeLabel();
+  });
+  matchMedia("(prefers-color-scheme: light)").addEventListener("change", function (e) {
+    try { if (localStorage.getItem("theme")) return; } catch (err) {}
+    root.dataset.theme = e.matches ? "light" : "dark";
+    syncThemeLabel();
+  });
+
+  /* ---- Mobile menu ---- */
+  var menuBtn = document.getElementById("menu-btn");
+  var mobileNav = document.getElementById("mobile-nav");
+  function setMenu(open) {
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    mobileNav.hidden = !open;
+  }
+  menuBtn.addEventListener("click", function () { setMenu(mobileNav.hidden); });
+  mobileNav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !mobileNav.hidden) { setMenu(false); menuBtn.focus(); }
+  });
+  addEventListener("resize", function () { if (innerWidth >= 860 && !mobileNav.hidden) setMenu(false); });
+
+  /* ---- Active nav link ---- */
+  var navLinks = $$(".nav-links a");
+  var spy = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach(function (a) {
+        if (a.getAttribute("href") === "#" + entry.target.id) a.setAttribute("aria-current", "location");
+        else a.removeAttribute("aria-current");
+      });
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  navLinks.forEach(function (a) { var s = $(a.getAttribute("href")); if (s) spy.observe(s); });
+
+  /* ---- Terminal typing (content is already in the HTML; typed out for effect) ---- */
+  var steps = $$(".term-step");
+  if (!reduceMotion && steps.length) {
+    root.classList.add("js-typing");
+    var cmds = steps.map(function (step) {
+      var line = $(".term-line", step), node = line.lastChild;
+      var text = node && node.nodeType === 3 ? node.nodeValue : "";
+      if (text) node.nodeValue = "";
+      return { node: node, text: text, line: line };
+    });
+    (function run(i) {
+      if (i >= steps.length) return;
+      var step = steps[i], c = cmds[i], k = 0;
+      step.classList.add("on");
+      if (!c.text) { step.classList.add("done"); return run(i + 1); }
+      c.line.classList.add("typed-caret");
+      (function type() {
+        c.node.nodeValue = c.text.slice(0, ++k);
+        if (k < c.text.length) return setTimeout(type, 45 + Math.random() * 55);
+        c.line.classList.remove("typed-caret");
+        setTimeout(function () { step.classList.add("done"); setTimeout(function () { run(i + 1); }, 380); }, 180);
+      })();
+    })(0);
+  }
+
+  /* ---- Count-up: final values are in the HTML; animate once visible ---- */
+  var counters = $$("[data-count]");
+  if (!reduceMotion && counters.length) {
+    counters.forEach(function (el) {
+      var num = el.closest(".num");
+      if (num && !num.style.minWidth) num.style.minWidth = num.textContent.length + "ch";
+      el.textContent = el.dataset.from || "0";
+    });
+    var countIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        countIO.unobserve(entry.target);
+        var el = entry.target, to = Number(el.dataset.count), from = Number(el.dataset.from || 0), t0 = performance.now();
+        (function tick(now) {
+          var k = Math.min(1, (now - t0) / 1400), eased = 1 - Math.pow(1 - k, 3);
+          el.textContent = String(Math.round(from + (to - from) * eased));
+          if (k < 1) requestAnimationFrame(tick);
+        })(t0);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(function (el) { countIO.observe(el); });
+  }
+
+  /* ---- Scroll reveal (anything already visible is shown immediately) ---- */
+  if (!reduceMotion) {
+    var revealIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add("in"); revealIO.unobserve(entry.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    $$("[data-reveal]").forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < innerHeight && r.bottom > 0) el.classList.add("in"); else revealIO.observe(el);
+    });
+    root.classList.add("reveal-ready");
+  }
+
+  /* ---- Work filters ---- */
+  var filters = $$("[data-filter]");
+  var items = $$("#cards > li");
+  var countEl = document.getElementById("work-count");
+  filters.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = btn.dataset.filter, shown = 0;
+      items.forEach(function (li) {
+        var match = f === "all" || li.dataset.tags.split(" ").indexOf(f) !== -1;
+        li.hidden = !match;
+        if (match) shown++;
+      });
+      filters.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+      countEl.textContent = shown + (shown === 1 ? " project" : " projects");
+    });
+  });
+
+  /* ---- Case-study modal: focus trap, Esc, backdrop click, focus restore ---- */
+  var dialog = document.getElementById("case-dialog");
+  var body = document.getElementById("case-body");
+  var closeBtn = document.getElementById("case-close");
+  var trigger = null;
+  function openCase(btn) {
+    var tpl = document.getElementById(btn.dataset.case);
+    if (!tpl) return;
+    trigger = btn;
+    document.getElementById("case-title").textContent = tpl.dataset.title;
+    document.getElementById("case-eyebrow").textContent = tpl.dataset.eyebrow;
+    body.replaceChildren(tpl.content.cloneNode(true));
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    closeBtn.focus();
+  }
+  function closeCase() { if (dialog.open) dialog.close(); }
+  $$("[data-case]").forEach(function (btn) { btn.addEventListener("click", function () { openCase(btn); }); });
+  closeBtn.addEventListener("click", closeCase);
+  dialog.addEventListener("click", function (e) { if (e.target === dialog) closeCase(); });
+  dialog.addEventListener("close", function () { if (trigger) trigger.focus(); });
+  dialog.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { e.preventDefault(); closeCase(); return; }
+    if (e.key !== "Tab") return;
+    var f = $$('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])', dialog);
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+
+  /* ---- Copy email ---- */
+  var copyBtn = document.getElementById("copy-email");
+  var copyStatus = document.getElementById("copy-status");
+  var copyLabel = copyBtn.querySelector("span");
+  copyBtn.addEventListener("click", function () {
+    var done = function (ok) {
+      copyLabel.textContent = ok ? "Email copied" : "Copy failed";
+      copyStatus.textContent = ok ? "Email copied to clipboard" : "Copy failed. Select the address instead.";
+      copyBtn.querySelector("use").setAttribute("href", ok ? "#i-check" : "#i-copy");
+      setTimeout(function () { copyLabel.textContent = "Copy email"; copyBtn.querySelector("use").setAttribute("href", "#i-copy"); copyStatus.textContent = ""; }, 2500);
+    };
+    if (navigator.clipboard) navigator.clipboard.writeText("sarveshsingh1322@gmail.com").then(function () { done(true); }, function () { done(false); });
+    else done(false);
+  });
+
+  /* ---- Mailto form ---- */
+  document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = this.elements.name.value.trim();
+    var message = this.elements.message.value.trim();
+    var subject = "Portfolio enquiry" + (name ? " from " + name : "");
+    var bodyText = message + (name ? "\n\n— " + name : "");
+    var link = document.createElement("a");
+    link.href = "mailto:sarveshsingh1322@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyText);
+    link.click();
+  });
+
+  /* ================= Extra motion (all skipped under reduced motion) ================= */
+  if (reduceMotion) return;
+  var finePointer = matchMedia("(pointer: fine)").matches;
+
+  /* ---- Scroll progress ---- */
+  var bar = document.getElementById("progress"), ticking = false;
+  function syncProgress() {
+    ticking = false;
+    var max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, scrollY / max) : 0) + ")";
+  }
+  addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(syncProgress); } }, { passive: true });
+  syncProgress();
+
+  /* ---- Decrypt text: scrambles a text node, then resolves left to right ---- */
+  var GLYPHS = "01#$%&<>/\\{}[]=+*?";
+  function decrypt(node, dur) {
+    var final = node.nodeValue, t0 = performance.now();
+    (function frame(now) {
+      var k = Math.min(1, (now - t0) / dur), out = "";
+      for (var i = 0; i < final.length; i++) {
+        var ch = final[i];
+        out += (ch === " " || i < final.length * k) ? ch : GLYPHS[(Math.random() * GLYPHS.length) | 0];
+      }
+      node.nodeValue = out;
+      if (k < 1) requestAnimationFrame(frame); else node.nodeValue = final;
+    })(t0);
+  }
+  function decryptEl(el, dur) {
+    if (!el.getAttribute("aria-label")) el.setAttribute("aria-label", el.textContent.trim());
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n;
+    while ((n = walker.nextNode())) if (n.nodeValue.trim()) decrypt(n, dur);
+  }
+  var heroTitle = document.getElementById("hero-title");
+  decryptEl(heroTitle, 1100);
+  var eyebrowIO = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { eyebrowIO.unobserve(e.target); decryptEl(e.target, 700); } });
+  }, { threshold: 1 });
+  $$(".eyebrow").forEach(function (el) { eyebrowIO.observe(el); });
+
+  /* ---- In-view staggering for grids, timeline draw, chips ---- */
+  $$("[data-anim]").forEach(function (list) {
+    Array.prototype.forEach.call(list.children, function (c, i) { c.style.setProperty("--i", i); });
+  });
+  $$(".skills").forEach(function (ul) {
+    Array.prototype.forEach.call(ul.children, function (c, i) { c.style.setProperty("--i", i); });
+  });
+  var viewIO = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in-view"); viewIO.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -10% 0px" });
+  $$("[data-anim], [data-line]").forEach(function (el) {
+    var r = el.getBoundingClientRect();
+    if (r.top < innerHeight && r.bottom > 0) el.classList.add("in-view"); else viewIO.observe(el);
+  });
+  root.classList.add("anim-ready");
+  // Clear stagger delays once shown, so hover and filtering respond instantly.
+  $$("[data-anim] > *").forEach(function (c) {
+    c.addEventListener("transitionend", function () { c.style.transitionDelay = "0s"; }, { once: true });
+  });
+
+  /* ---- Re-animate cards on filter ---- */
+  filters.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var n = 0;
+      items.forEach(function (li) {
+        if (li.hidden || !li.animate) return;
+        li.animate([{ opacity: 0, transform: "translateY(14px) scale(.97)" }, { opacity: 1, transform: "none" }],
+          { duration: 420, delay: n++ * 60, easing: "cubic-bezier(.2,.7,.2,1)", fill: "backwards" });
+      });
+    });
+  });
+
+  /* ---- Card spotlight + 3D tilt (mouse only) ---- */
+  if (finePointer) {
+    $$(".card").forEach(function (card) {
+      var spot = document.createElement("span");
+      spot.className = "spot"; spot.setAttribute("aria-hidden", "true");
+      card.prepend(spot);
+      card.addEventListener("pointermove", function (e) {
+        var r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        card.style.setProperty("--mx", x * 100 + "%");
+        card.style.setProperty("--my", y * 100 + "%");
+        card.classList.add("tilting");
+        card.style.transform = "perspective(900px) rotateX(" + ((.5 - y) * 7).toFixed(2) + "deg) rotateY(" + ((x - .5) * 9).toFixed(2) + "deg) translateY(-4px)";
+      });
+      card.addEventListener("pointerleave", function () {
+        card.classList.remove("tilting");
+        card.style.transform = "";
+      });
+    });
+  }
+
+  /* ---- Threat-graph background: drifting nodes, links and travelling packets ---- */
+  var canvas = document.getElementById("net");
+  var ctx = canvas && canvas.getContext("2d");
+  if (ctx) {
+    var W, H, nodes = [], packets = [], rgb = "34,211,238", mouse = { x: -1e4, y: -1e4 }, raf = 0;
+    var LINK = 140;
+    function readColor() {
+      var hex = getComputedStyle(root).getPropertyValue("--accent").trim().replace("#", "");
+      if (hex.length === 6) rgb = [0, 2, 4].map(function (i) { return parseInt(hex.substr(i, 2), 16); }).join(",");
+    }
+    function size() {
+      var dpr = Math.min(devicePixelRatio || 1, 1.5);
+      W = innerWidth; H = innerHeight;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var want = Math.round(Math.min(70, W * H / 22000));
+      while (nodes.length < want) nodes.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35, r: Math.random() * 1.6 + .8, hot: Math.random() < .08 });
+      nodes.length = want;
+    }
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      var i, j, a, b, dx, dy, d;
+      for (i = 0; i < nodes.length; i++) {
+        a = nodes[i];
+        a.x += a.vx; a.y += a.vy;
+        if (a.x < 0 || a.x > W) a.vx *= -1;
+        if (a.y < 0 || a.y > H) a.vy *= -1;
+        dx = a.x - mouse.x; dy = a.y - mouse.y; d = dx * dx + dy * dy;
+        if (d < 14400) { a.x += dx * .015; a.y += dy * .015; }
+        for (j = i + 1; j < nodes.length; j++) {
+          b = nodes[j]; dx = a.x - b.x; dy = a.y - b.y; d = Math.sqrt(dx * dx + dy * dy);
+          if (d < LINK) {
+            ctx.strokeStyle = "rgba(" + rgb + "," + (1 - d / LINK) * .35 + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+            if (packets.length < 14 && Math.random() < .0009) packets.push({ a: a, b: b, t: 0 });
+          }
+        }
+      }
+      for (i = 0; i < nodes.length; i++) {
+        a = nodes[i];
+        ctx.fillStyle = a.hot ? "rgba(244,114,182,.9)" : "rgba(" + rgb + ",.85)";
+        ctx.beginPath(); ctx.arc(a.x, a.y, a.hot ? a.r + 1 : a.r, 0, 6.283); ctx.fill();
+      }
+      for (i = packets.length - 1; i >= 0; i--) {
+        var p = packets[i]; p.t += .018;
+        if (p.t >= 1) { packets.splice(i, 1); continue; }
+        var px = p.a.x + (p.b.x - p.a.x) * p.t, py = p.a.y + (p.b.y - p.a.y) * p.t;
+        ctx.fillStyle = "rgba(" + rgb + ",1)";
+        ctx.shadowColor = "rgba(" + rgb + ",1)"; ctx.shadowBlur = 8;
+        ctx.beginPath(); ctx.arc(px, py, 1.8, 0, 6.283); ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+      raf = requestAnimationFrame(draw);
+    }
+    readColor(); size();
+    addEventListener("resize", size);
+    addEventListener("pointermove", function (e) { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+    document.addEventListener("pointerleave", function () { mouse.x = mouse.y = -1e4; });
+    themeBtn.addEventListener("click", readColor);
+    document.addEventListener("visibilitychange", function () {
+      cancelAnimationFrame(raf);
+      if (!document.hidden) raf = requestAnimationFrame(draw);
+    });
+    // Start after first paint so it never delays the main content.
+    setTimeout(function () { raf = requestAnimationFrame(draw); }, 300);
+  }
+})();
+</script>
+</body>
+</html>
