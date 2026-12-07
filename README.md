@@ -17,16 +17,13 @@ dependencies, trackers or external requests.
 | `robots.txt`, `sitemap.xml` | Search engine files |
 | `.nojekyll` | Tells GitHub Pages to serve files as they are |
 
-## Publish on GitHub Pages (https://shavy4452.github.io/sarveshsingh.github.io/)
-
-The site is published from the repository
-**https://github.com/shavy4452/sarveshsingh.github.io**. Because the account is
-`shavy4452`, GitHub serves this repository as a project site under
-`shavy4452.github.io/sarveshsingh.github.io/`. The address
-`sarveshsingh.github.io` belongs to a different GitHub account.
+## Publish on GitHub Pages (https://shavy4452.github.io)
 
 1. Sign in to GitHub as **shavy4452**.
-2. Open the repository **`sarveshsingh.github.io`**.
+2. Create a **public** repository named exactly **`shavy4452.github.io`**
+   (or rename the existing `sarveshsingh.github.io` repository to that name in
+   Settings → General). If it already exists, review its contents before
+   replacing anything.
 3. Upload the **contents** of this folder to the repository root (not inside a
    subfolder). Keep the `assets` folder. Make sure `.nojekyll` is included; if
    the web uploader hides it, add an empty file with that name.
@@ -34,28 +31,23 @@ The site is published from the repository
 5. Open **Settings → Pages → Build and deployment**, choose **Deploy from a
    branch**, select **main** and **/(root)**, then **Save**.
 6. Wait for the deployment (Actions tab) to finish, then open
-   **https://shavy4452.github.io/sarveshsingh.github.io/**.
+   **https://shavy4452.github.io/**.
 
 Using Git instead of the web uploader:
 
 ```bash
-git clone https://github.com/shavy4452/sarveshsingh.github.io.git
+git clone https://github.com/shavy4452/shavy4452.github.io.git
 # copy every file from this folder into the clone, then:
-cd sarveshsingh.github.io
+cd shavy4452.github.io
 git add -A
 git commit -m "Publish portfolio"
 git push
 ```
 
-Note: search engines only read `robots.txt` at the root of a host
-(`shavy4452.github.io/robots.txt`), so the copy in this project site is
-ignored. That's harmless: the page has no `noindex`, and the sitemap is still
-valid if submitted in Google Search Console.
-
 ### Hosting under a different address
 
-If the site moves (for example to `https://shavy4452.github.io/` by renaming
-the repository to `shavy4452.github.io`, or to a custom domain), every page link
+If the site lives at another URL (for example a project repository such as
+`https://shavy4452.github.io/portfolio/` or a custom domain), every page link
 still works because paths are relative. Update the absolute URLs used by search
 engines and link previews:
 
